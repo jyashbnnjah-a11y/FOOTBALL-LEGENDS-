@@ -1,0 +1,61 @@
+{
+  "note": "Prototype seed data only; ratings and details require verification before production.",
+  "players": [
+    {
+      "id": "mbappe",
+      "fullName": "Kylian Mbappé",
+      "nationality": "France",
+      "position": "ST",
+      "baseOverall": null,
+      "cardType": "Regular"
+    },
+    {
+      "id": "salah",
+      "fullName": "Mohamed Salah",
+      "nationality": "Egypt",
+      "position": "RW",
+      "baseOverall": null,
+      "cardType": "Regular"
+    },
+    {
+      "id": "debruyne",
+      "fullName": "Kevin De Bruyne",
+      "nationality": "Belgium",
+      "position": "CM",
+      "baseOverall": null,
+      "cardType": "Regular"
+    },
+    {
+      "id": "kane",
+      "fullName": "Harry Kane",
+      "nationality": "England",
+      "position": "ST",
+      "baseOverall": null,
+      "cardType": "Regular"
+    },
+    {
+      "id": "modric",
+      "fullName": "Luka Modrić",
+      "nationality": "Croatia",
+      "position": "CM",
+      "baseOverall": null,
+      "cardType": "Regular"
+    },
+    {
+      "id": "rudiger",
+      "fullName": "Antonio Rüdiger",
+      "nationality": "Germany",
+      "position": "CB",
+      "baseOverall": null,
+      "cardType": "Regular"
+    },
+    {
+      "id": "ronaldinho",
+      "fullName": "Ronaldinho",
+      "nationality": "Brazil",
+      "position": "CAM",
+      "baseOverall": null,
+      "cardType": "Legends"
+    }
+  ]
+}
